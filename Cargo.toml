@@ -1,0 +1,11 @@
+[package]
+name = "wati"
+version = "0.1.0"
+edition = "2024"
+license = "BUSL-1.1"
+description = "Wâti (ᐋᐧᑎ) Rust embedded database"
+repository = "https://github.com/leontoeides/wati"
+readme = "README.md"
+publish = true
+
+[dependencies]
